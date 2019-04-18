@@ -10,17 +10,17 @@ Things you are going to need to have previous experience with:
 
 1. Clone or Fork the github repository for this application here. [Bamazon Repository Page](https://github.com/Vincent440/bamazon) using your command line.
 
+1. Open up MySQL workbench
+   * Connect to the server
+   * Run the schema.sql file to create the database
+   * then run the seeds.sql file to insert mock data into the products table of the database. 
+
 1. Once you have the files installed locally you will need to update your password in the files as well as verify the database settings are set up according to your local configuration. Verify these settings are correct before moving onto the next step.
    * host
    * port
    * user
    * password
    * database
-
-1. Open up MySQL workbench
-   * Connect to the server
-   * Run the schema.sql file to create the database
-   * then run the seeds.sql file to insert mock data into the products table of the database. 
 
 1. Open up the command line interface and run NPM install to download the required node package manager files the application requires. 
 
