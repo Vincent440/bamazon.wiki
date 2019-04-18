@@ -27,6 +27,7 @@ In the CLI/Terminal.
 
 1. Prompts for the Amount of that Item they would like to buy
    * This must be a valid whole number input, greater then 0.
+![Image of Item amount validation](https://github.com/Vincent440/bamazon/blob/master/images/cus/amountval.png)
 
 1. Once the User has entered an ID , and an Order Amount:
    * __IF Amount is in-stock:__ 
