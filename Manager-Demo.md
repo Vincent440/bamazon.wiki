@@ -5,7 +5,7 @@ If you have already completed all the steps in [Getting Started](https://github.
 Then you are ready to begin, this page demonstrates below what the functioning bamazonManager.js file should look like.
 
 ---
-Running the file you will be inquirer prompted for a command input which will look similar to this:
+Running the file the user will be inquirer prompted for a command input which will look similar to this:
 ![manager command list screen](https://github.com/Vincent440/bamazon/blob/master/images/man/managerprompt.png)
 
 The Bamazon Managers View, allows the user to:
@@ -18,7 +18,7 @@ Selecting this command will display all of the products data from the bamazon da
  Display only items with a stock quantity. 
    * Prompts user to enter number amount 
 ![View low stock amount number input](https://github.com/Vincent440/bamazon/blob/master/images/man/lowamount.png)
-   * then Selects from the products table all item data that has a stock quantity less then the amount the user has input, Default is: 100
+   * then Selects from the products table all item data that has a stock quantity less then the amount the user has input,Default:(100)
 ![Viewing low stock amount table display](https://github.com/Vincent440/bamazon/blob/master/images/man/lowinvdisplay.png)
 * "Add to Inventory": ADD to the stock amount of a specific Item ID
    * Prompts user to enter a valid item ID from the products table
