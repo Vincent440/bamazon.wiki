@@ -1,4 +1,4 @@
-# bamazonManager.js File DEMO
+# DEMO of the bamazonManager.js File 
 
 
 ---
