@@ -15,8 +15,10 @@ Selecting this command will display all of the products data from the bamazon da
 
 * "View Low Inventory":
  Display only items with a stock quantity. 
-   * Prompts user to enter number amount, then Selects from the products table all item data that has a stock quantity less then the amount the user has input, Default is: 100
-
+   * Prompts user to enter number amount 
+![View low stock amount number input](https://github.com/Vincent440/bamazon/blob/master/images/man/lowamount.png)
+   * then Selects from the products table all item data that has a stock quantity less then the amount the user has input, Default is: 100
+![Viewing low stock amount table display](https://github.com/Vincent440/bamazon/blob/master/images/man/lowinvdisplay.png)
 * "Add to Inventory": ADD to the stock amount of a specific Item ID
    * Prompts user to enter a valid item ID from the products table, prompts for a number to add to that stock quantity of that item, updates the database to increase the stock amount by that number for the item of the ID the user entered. 
 
