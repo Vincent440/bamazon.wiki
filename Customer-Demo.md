@@ -47,4 +47,4 @@ In the CLI/Terminal.
         * The Current inventory is redisplayed and the user is prompted to again to enter item ID and amount to place new order
 
 ---
-[Wiki Home Page](https://github.com/Vincent440/bamazon/wiki)
+[Wiki Home Page](https://github.com/Vincent440/bamazon/wiki) | * [Bamazon Readme](https://github.com/Vincent440/bamazon/blob/master/README.md)
