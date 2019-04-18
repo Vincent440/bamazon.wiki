@@ -1,1 +1,1 @@
-This application was created by Vincent Shury, in the CWRU Coding bootcamp in Cleveland, OH. 
+This application was created by Vincent Shury, enrolled in the CWRU Coding bootcamp in Cleveland, OH. 
