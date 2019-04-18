@@ -34,8 +34,8 @@ In the CLI/Terminal.
       * Then the order is placed and the total cost of the order is displayed in a table with order information. An inquirer confirm prompt is then displayed to the user:
          * Would you like to make another purchase?
             * YES displays the updated inventory & prompts user to enter ID + Amount to make another purchase.
-![Image of Item amount validation](https://github.com/Vincent440/bamazon/blob/master/images/cus/cusvalidorder.png)
-            * NO to exit the application. 
+![Image of Successful order completed table](https://github.com/Vincent440/bamazon/blob/master/images/cus/cusvalidorder.png)
+            * NO exits the application. 
 
    * __IF amount is NOT in-stock:__
 
