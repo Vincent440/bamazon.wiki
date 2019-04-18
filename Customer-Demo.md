@@ -36,7 +36,7 @@ In the CLI/Terminal.
             * YES displays the updated inventory & prompts user to enter ID + Amount to make another purchase.
 ![Image of Successful order completed table](https://github.com/Vincent440/bamazon/blob/master/images/cus/cusvalidorder.png)
             * NO exits the application. 
-
+![Image of Selecting NO to Exit App](https://github.com/Vincent440/bamazon/blob/master/images/cus/exitapp.png)
    * __IF amount is NOT in-stock:__
 
         * The Order is blocked 
