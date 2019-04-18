@@ -1,5 +1,8 @@
 # Demo of the bamazonManager.js file 
 
+If you have already completed all the steps in [Getting Started](https://github.com/Vincent440/bamazon/wiki/Getting-Started).
+
+Then you are ready to begin, this page demonstrates below what the functioning bamazonManager.js file should look like.
 
 ---
 
