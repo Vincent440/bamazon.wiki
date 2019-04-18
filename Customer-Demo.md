@@ -16,11 +16,14 @@ In the CLI/Terminal.
    * Item Name
    * Price
 
+* After you have started the application you should see a screen similar to this:
 ![Image of customer inventory view on file load](https://github.com/Vincent440/bamazon/blob/master/images/cus/cusdisplay.png)
 
 1. Prompts For the user to enter a Item ID
    * The ID entered must a _whole number & **Valid** item-ID_
-   * A Valid ID would only be an item ID that was displayed to the user from the table showing all items currently IN-Stock in the database. 
+   * A Valid ID would only be an item ID that was displayed to the user from the table showing all items currently IN-Stock in the database.
+![Image of ITEM ID validation](https://github.com/Vincent440/bamazon/blob/master/images/cus/idvalid.png)
+
 
 1. Prompts for the Amount of that Item they would like to buy
    * This must be a valid whole number input, greater then 0.
