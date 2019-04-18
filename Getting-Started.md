@@ -9,6 +9,9 @@ Things you are going to need to have previous experience with:
 * Terminal/Cli - to run the app.
 
 1. Clone or Fork the github repository for this application here. [Bamazon Repository Page](https://github.com/Vincent440/bamazon) using your command line.
+```
+https://github.com/Vincent440/bamazon.git
+```
 
 1. Open up MySQL workbench
    * Connect to the server
@@ -22,6 +25,11 @@ Things you are going to need to have previous experience with:
    * password
    * database
 
-1. Open up the command line interface and run NPM install to download the required node package manager files the application requires. 
+![customer connection code](https://github.com/Vincent440/bamazon/blob/master/images/connectformat.png)
 
-1. After you have the Bamazon database set up, your password to the database password in the JavaScript files, and the required NPM packages installed you are ready to execute the application. 
+1. Open up the command line interface and run NPM install to download the required node package manager files the application requires.
+```
+npm install
+```
+
+1. After you have the Bamazon database set up your password to the database password in the JavaScript files, and the required NPM packages installed you are ready to execute the application. 
