@@ -35,5 +35,4 @@ npm install
 1. After you have the Bamazon database set up your password to the database password in the JavaScript files, and the required NPM packages installed you are ready to execute the application. 
 
 ---
-* [Wiki Home Page](https://github.com/Vincent440/bamazon/wiki)
-* [Customer File Demo](https://github.com/Vincent440/bamazon/wiki/Customer-Demo)
+[ Wiki Home Page ](https://github.com/Vincent440/bamazon/wiki) | [ Customer File Demo ](https://github.com/Vincent440/bamazon/wiki/Customer-Demo)  | [ Manager Demo ](https://github.com/Vincent440/bamazon/wiki/Manager-Demo) | [ README ](https://github.com/Vincent440/bamazon/blob/master/README.md)
