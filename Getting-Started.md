@@ -1,4 +1,4 @@
-# Getting Started with the Bamazon application
+# Getting Started with the Bamazon Application
 
 There are a few steps involved with using this application. 
 
