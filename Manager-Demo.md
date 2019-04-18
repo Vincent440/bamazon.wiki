@@ -38,3 +38,6 @@ Selecting this command will display all of the products data from the bamazon da
 * "EXIT": Exits the application.
    * Every command will send the user back to the menu screen, this option is available to Exit the application at anytime user is at the menu screen:
 ![Exit application command](https://github.com/Vincent440/bamazon/blob/master/images/man/exitapp.png)
+
+---
+[Wiki Home Page](https://github.com/Vincent440/bamazon/wiki)
