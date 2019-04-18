@@ -2,3 +2,28 @@
 
 
 ---
+
+
+The Bamazon Managers View, allows the user to:
+* "View Products for Sale" :
+Selecting this command will display all of the products data from the bamazon database like below:
+![Image of view all products](https://github.com/Vincent440/bamazon/blob/master/images/man/mandisplayall.png)
+
+
+* "View Low Inventory":
+ Display only items with a stock quantity. 
+   * Prompts user to enter number amount, then Selects from the products table all item data that has a stock quantity less then the amount the user has input, Default is: 100
+
+* "Add to Inventory": ADD to the stock amount of a specific Item ID
+   * Prompts user to enter a valid item ID from the products table, prompts for a number to add to that stock quantity of that item, updates the database to increase the stock amount by that number for the item of the ID the user entered. 
+
+* "Add New Product": ADD a completely new item to the Inventory.
+   * Prompts user to enter the New Product information:
+      * Name
+      * Department
+      * Stock quantity
+      * Price $
+   * This information is then Pushed to the products table of the Bamazon database, creating the new product information from what the user has entered. 
+
+* "EXIT": Exits the application.
+   * Every command will send the user back to the menu screen, this option is available to Exit the application at anytime user is at the menu screen. 
