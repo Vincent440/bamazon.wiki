@@ -1,0 +1,1 @@
+# Demo of the bamazonCustomer.js file
