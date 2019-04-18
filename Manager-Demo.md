@@ -31,8 +31,9 @@ Selecting this command will display all of the products data from the bamazon da
       * Department
       * Stock quantity
       * Price $
+   * displaying the new item in table format to the user
 ![create new item screen](https://github.com/Vincent440/bamazon/blob/master/images/man/createnewitem.png)
-   * This information is then Pushed to the products table of the Bamazon database, creating the new product information from what the user has entered and displaying the new item in table format to the user like below: 
+   * This information is then Pushed to the products table of the Bamazon database, creating the new product information from what the user has like which can then be viewed from the inventory screen like below: 
 ![item created showing it in inventory screen](https://github.com/Vincent440/bamazon/blob/master/images/man/displaycreated.png)
 * "EXIT": Exits the application.
    * Every command will send the user back to the menu screen, this option is available to Exit the application at anytime user is at the menu screen:
