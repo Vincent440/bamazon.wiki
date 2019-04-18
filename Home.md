@@ -6,4 +6,4 @@ View the wiki sidebar to jump to specific help pages related to this application
 * [Getting Started](https://github.com/Vincent440/bamazon/wiki/Getting-Started)
 * [Customer File Demo](https://github.com/Vincent440/bamazon/wiki/Customer-Demo)
 * __Manager JavaScript file DEMO__
-* [Bamazon Readme](https://github.com/Vincent440/bamazon/master/readme.md)
+* [Bamazon Readme](https://github.com/Vincent440/bamazon/blob/master/README.md)
