@@ -24,4 +24,4 @@ Things you are going to need to have previous experience with:
 
 1. Open up the command line interface and run NPM install to download the required node package manager files the application requires. 
 
-1. After you have the Database set up, The password in the javascript files, and the Required NPM packages installed you are ready to execute the applications. 
+1. After you have the Bamazon database set up, your password to the database password in the JavaScript files, and the required NPM packages installed you are ready to execute the application. 
