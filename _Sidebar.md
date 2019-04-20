@@ -5,4 +5,4 @@
 ---
 * [Readme ](https://github.com/Vincent440/bamazon/blob/master/README.md) | [Repository](https://github.com/Vincent440/bamazon)
 
-__[Demo Youtube Video](https://youtu.be/CmccdhrUFPM)__
+* __[Demo Youtube Video](https://youtu.be/CmccdhrUFPM)__
